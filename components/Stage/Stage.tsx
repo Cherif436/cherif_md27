@@ -13,7 +13,7 @@ export default function Stage() {
   const { theme } = useTheme();
 
   return (
-    <section className="mt-20 max-w-full leading-8 scroll-mt-28 ml-[3rem] mr-[3rem] md:ml-[5rem] lg:ml-[13rem] md:mr-[5rem] lg:mr-[13rem]">
+    <section className="mt-20 max-w-full leading-8 scroll-mt-28 ml-[3rem] mr-[3rem] md:ml-[5rem] md:ml-[1rem] lg:ml-[13rem] md:mr-[5rem] sm:mr-[1rem] lg:mr-[13rem]">
       <div className='col flex justify-center flex-col items-center w-full h-full'>
         <h1 className='text-3xl uppercase font-extrabold text-blue-900 mt-2'>Education</h1>
         <VerticalTimeline lineColor="">
