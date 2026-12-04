@@ -64,7 +64,7 @@ const Home: FC = () => {
         <Link href={"/contact"} className="flex items-center gap-2 py-3 text-white transition bg-blue-800 rounded-full outline-none dark:bg-gray-800 group px-7 focus:scale-110 hover:scale-110 hover:bg-blue-950 active:scale-105">
           Contact me here{" "} <BsArrowRight className="transition opacity-70 group-hover:translate-x-1" />
         </Link>
-        <a className="flex items-center gap-2 py-3 text-white transition bg-blue-800 rounded-full outline-none dark:bg-gray-800 group px-7 focus:scale-110 hover:scale-110 hover:bg-blue-950 active:scale-105" href="/CV.pdf" download>
+        <a className="flex items-center gap-2 py-3 text-white transition bg-blue-800 rounded-full outline-none dark:bg-gray-800 group px-7 focus:scale-110 hover:scale-110 hover:bg-blue-950 active:scale-105" href="/cv_cherif.pdf" download>
           Download CV{" "}
           <HiDownload className="transition opacity-60 group-hover:translate-y-1" />
         </a>
@@ -141,7 +141,7 @@ const Home: FC = () => {
                   >
                     Send message
                   </button>
-                  <a className="px-6 py-3 mb-1 mr-1 text-sm font-bold text-white uppercase transition-all duration-150 ease-linear bg-blue-800 rounded-full shadow outline-none dark:bg-gray-900 bg-gradient-to-r active:bg-blue-900 hover:shadow-lg focus:outline-none" href="/CV.pdf" download="CV.pdf"> Download CV</a>
+                  <a className="px-6 py-3 mb-1 mr-1 text-sm font-bold text-white uppercase transition-all duration-150 ease-linear bg-blue-800 rounded-full shadow outline-none dark:bg-gray-900 bg-gradient-to-r active:bg-blue-900 hover:shadow-lg focus:outline-none" href="/CV.pdf" download="cv_cherif.pdf"> Download CV</a>
                 </div>
               </div>
             </div>
